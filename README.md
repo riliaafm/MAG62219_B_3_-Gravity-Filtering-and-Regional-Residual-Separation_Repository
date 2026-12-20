@@ -1,5 +1,6 @@
 # Tutorial GravMag: Gravity Filtering dan Regional-Residual Separation
 Project Base - GravMag Digital Lab - Faculty of Science, Technology, and Mathematics
+-
 MAG62219 Metode Gravitasi dan Magnetik | Kelas: `Metode Gravitasi dan Magnetik B` | Kelompok: `3`
 
 ## Isi repository
