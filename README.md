@@ -5,24 +5,22 @@ Project Base - GravMag Digital Lab - Faculty of Science, Technology, and Mathema
 MAG62219 Metode Gravitasi dan Magnetik | Kelas: `Metode Gravitasi dan Magnetik B` | Kelompok: `3`
 
 ## Isi repository
-| Berkas / folder | Keterangan |
+| Branch | Keterangan |
 |---|---|
-| `MAG62219_KELAS_KELOMPOK_RegionalResidual_Notebook.ipynb` | Notebook utama (1 persiapan, 2 data, 3 QC, 4 fungsi (4.1 polinomial, 4.2 upward continuation empat langkah, 4.3 gambar langkah demi langkah), 5 uji parameter, 6 hasil, 7 interpretasi, 8 keterbatasan, 9 masalah umum, 10 ringkasan satu menit, 11 cakupan) |
-| `data/` | `grid_mentah.csv` (sengaja berisi 1 NaN dan 1 lonjakan), `grid_bersih.csv`, `kunci_jawaban.csv` (regional dan residual sebenarnya), `METADATA.md` |
-| `output/` | `uji_orde_polinomial.csv`, `uji_tinggi_upward_continuation.csv`, `hasil_regional_residual.csv` |
-| `figures/` | 01 data dan QC, 02 uji parameter, 03 peta regional-residual, 04 profil, 05 langkah demi langkah upward continuation |
-| `gravfilter.py`, `tests/` | Fungsi pengolahan (salinan dari Bagian 4 notebook) yang bisa diimpor ulang + uji unit (`python tests/test_gravfilter.py`) |
-| `docs/` | `HANDOFF.md` (serah terima), `LAPORAN_QC.md`, `PENJELASAN_KODE.md` (asal usul, definisi, dan fungsi tiap kode di notebook) |
-| `docs/video/` | Panduan rekam di Google Colab dan naskah video per peran: Data & QC Lead, Coding / Processing Lead, Testing & Parameter Lead |
-| `modul/` | Modul PDF 8-15 halaman (diisi kelompok) |
-| `logbook/` | Template logbook dan entri awal Data & QC / Coding |
+| `notebook` | Notebook utama format .ipynb dan file processing Python |
+| `data` | `grid_mentah.csv` (sengaja berisi 1 NaN dan 1 lonjakan), `grid_bersih.csv`, `kunci_jawaban.csv` (regional dan residual sebenarnya), `METADATA.md` |
+| `output` | `uji_orde_polinomial.csv`, `uji_tinggi_upward_continuation.csv`, `hasil_regional_residual.csv` |
+| `docs` | `LAPORAN_QC.md`, `PENJELASAN_KODE.md` (asal usul, definisi, dan fungsi tiap kode di notebook) |
+| `hasil` | Hasil Peta dan Grafik |
+| `modul` | Modul PDF Makalah Project Base |
+| `referensi` | Referensi dalam pengerjaan Project Base |
 | Tautan video YouTube | [Link Video Kelompok 3](https://youtu.be/1TjJ3FVMu0) |
 
 ## Cara menjalankan ulang
 1. Python 3.10+ lalu `pip install -r requirements.txt`
 2. `jupyter notebook`, buka notebook, pilih **Kernel > Restart & Run All**
-3. Seed tetap (`SEED = 62219`), sehingga angka pada tabel dan gambar identik di semua komputer. Folder `data/`, `output/`, dan `figures/` dibuat ulang otomatis.
-4. Uji unit: `python tests/test_gravfilter.py` (dari folder utama).
+3. Seed tetap (`SEED = 62219`), sehingga angka pada tabel dan gambar identik di semua komputer. Folder `data`, `output`, dan `hasil` dibuat ulang otomatis.
+4. Uji unit: `test_gravfilter.py` (dari branch notebook).
 5. Untuk data lapangan: siapkan data berbentuk **grid persegi dengan jarak sama** (anomali dalam mGal, koordinat dalam m), ganti sel pembuatan data di Bagian 2 dan sel QC di Bagian 3, lalu isi `data/METADATA.md`. Kunci jawaban tidak tersedia pada data lapangan sehingga RMSE tidak bisa dihitung; gunakan peta, profil, dan geologi untuk memilih parameter (lihat Bagian 5 dan 8 notebook).
 
 ## Pembagian peran dan alur kerja
