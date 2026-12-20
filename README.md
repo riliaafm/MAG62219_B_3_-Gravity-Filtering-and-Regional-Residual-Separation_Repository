@@ -16,11 +16,10 @@
 ![Reproducible](https://img.shields.io/badge/Hasil-Reproducible-2da44e)
 [![YouTube](https://img.shields.io/badge/Video-YouTube-FF0000?logo=youtube&logoColor=white)](https://youtu.be/1TjJ3FVWMu0?si=JBAH_ktrXIOjv88p)
 
-[🎬 Tonton Video](https://youtu.be/1TjJ3FVWMu0?si=JBAH_ktrXIOjv88p) ·
-[🧑‍🎓 Anggota](#-anggota-kelompok-3) ·
-[🚀 Cara Menjalankan](#-cara-menjalankan-ulang) ·
-[📁 Isi Repository](#-isi-repository) ·
-[👥 Pembagian Peran](#-pembagian-peran-dan-alur-kerja)
+[Video](https://youtu.be/1TjJ3FVWMu0?si=JBAH_ktrXIOjv88p) ·
+[Anggota](#-anggota-kelompok-3) ·
+[Cara Menjalankan](#-cara-menjalankan-ulang) ·
+[Isi Repository](#-isi-repository) ·
 
 </div>
 
@@ -30,12 +29,12 @@
 > **Repository ini adalah luaran resmi Kelompok 3** untuk mata kuliah **MAG62219 Metode Gravitasi dan Magnetik** (Kelas B).
 > Seluruh angka, tabel, dan gambar dapat direproduksi karena memakai seed tetap `SEED = 62219`.
 
-## 🧑‍🎓 Anggota Kelompok 3
+## Anggota Kelompok 3
 
 > [!NOTE]
 > **MAG62219 Metode Gravitasi dan Magnetik** · Kelas **B** · Kelompok **3**
 
-| No | 🧑‍🎓 Nama | 🪪 NIM |
+| No | Nama | NIM |
 |:---:|:---|:---:|
 | 1 | Nurafiyah Syafa | `245090700111002` |
 | 2 | Irga Putri Luciea Ramadhani | `245090700111013` |
@@ -48,54 +47,54 @@
 
 ---
 
-## 📌 Gambaran Singkat
+## Gambaran Singkat
 
 Project ini membahas pemisahan anomali **regional** dan **residual** pada data gravitasi, melalui:
 
-- 🧹 **QC data**: penanganan nilai hilang (NaN) dan lonjakan pada grid mentah
-- 📐 **Polinomial**: uji orde polinomial untuk anomali regional
-- ⬆️ **Upward Continuation (UC)**: uji tinggi kelanjutan ke atas
-- 🗺️ **Interpretasi**: peta, profil, dan keterbatasan metode
+- **QC data**: penanganan nilai hilang (NaN) dan lonjakan pada grid mentah
+- **Polinomial**: uji orde polinomial untuk anomali regional
+- **Upward Continuation (UC)**: uji tinggi kelanjutan ke atas
+- **Interpretasi**: peta, profil, dan keterbatasan metode
 
-### 🔄 Alur Pengolahan
+### Alur Pengolahan
 
 ```mermaid
 flowchart LR
-    A[📥 grid_mentah.csv] --> B[🧹 QC Data]
-    B --> C[✅ grid_bersih.csv]
-    C --> D[📐 Uji Orde Polinomial]
-    C --> E[⬆️ Uji Tinggi Upward Continuation]
-    D --> F[🧮 Regional & Residual]
+    A[grid_mentah.csv] --> B[QC Data]
+    B --> C[grid_bersih.csv]
+    C --> D[Uji Orde Polinomial]
+    C --> E[Uji Tinggi Upward Continuation]
+    D --> F[Regional & Residual]
     E --> F
-    F --> G[🗺️ Peta, Profil & Interpretasi]
+    F --> G[Peta, Profil & Interpretasi]
 ```
 
 ---
 
-## 📁 Isi Repository
+## Isi Repository
 
-| 📂 Folder / File | 📝 Keterangan |
+| Folder / File | Keterangan |
 |:---|:---|
-| 📓 `notebook` | Notebook utama format `.ipynb` dan file processing Python |
-| 🗃️ `data` | `grid_mentah.csv` (sengaja berisi 1 NaN dan 1 lonjakan), `grid_bersih.csv`, `kunci_jawaban.csv` (regional dan residual sebenarnya), `METADATA.md` |
-| 📤 `output` | `uji_orde_polinomial.csv`, `uji_tinggi_upward_continuation.csv`, `hasil_regional_residual.csv` |
-| 📚 `docs` | `LAPORAN_QC.md`, `PENJELASAN_KODE.md` (asal usul, definisi, dan fungsi tiap kode di notebook) |
-| 🖼️ `figures` | Hasil peta dan grafik |
-| 📕 `modul` | Modul PDF Makalah Project Base |
-| 🔖 `referensi` | Referensi dalam pengerjaan Project Base |
+| `notebook` | Notebook utama format `.ipynb` dan file processing Python |
+| `data` | `grid_mentah.csv` (sengaja berisi 1 NaN dan 1 lonjakan), `grid_bersih.csv`, `kunci_jawaban.csv` (regional dan residual sebenarnya), `METADATA.md` |
+| `output` | `uji_orde_polinomial.csv`, `uji_tinggi_upward_continuation.csv`, `hasil_regional_residual.csv` |
+| `docs` | `LAPORAN_QC.md`, `PENJELASAN_KODE.md` (asal usul, definisi, dan fungsi tiap kode di notebook) |
+| `figures` | Hasil peta dan grafik |
+| `modul` | Modul PDF Makalah Project Base |
+| `referensi` | Referensi dalam pengerjaan Project Base |
 
 > [!NOTE]
 > `grid_mentah.csv` **sengaja** berisi 1 NaN dan 1 lonjakan agar tahap QC dapat didemonstrasikan.
 
 ---
 
-## 🎬 Video Penjelasan
+## Video Penjelasan
 
 [![Video Kelompok 3](https://img.shields.io/badge/▶_Tonton-Video_Kelompok_3-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/1TjJ3FVWMu0?si=JBAH_ktrXIOjv88p)
 
 ---
 
-## 🚀 Cara Menjalankan Ulang
+## Cara Menjalankan Ulang
 
 1. Siapkan **Python 3.10+**, lalu jalankan:
    ```bash
@@ -114,9 +113,9 @@ flowchart LR
 
 ---
 
-## 👥 Pembagian Peran dan Alur Kerja
+## Pembagian Peran dan Alur Kerja
 
-| 📅 Minggu | ⚙️ Aktivitas | 🧑‍💻 Pelaksana Utama | 📦 Hasil |
+| Minggu | Aktivitas | Pelaksana Utama | Hasil |
 |:---:|:---|:---|:---|
 | 1 | Rapat awal, pembagian peran, bagi topik literatur | Ketua, Literature lead | Jadwal, daftar referensi |
 | 1 | Menetapkan format data, satuan, koordinat, metadata | **Data & QC Lead** | Skema data, `METADATA.md` |
@@ -129,7 +128,7 @@ flowchart LR
 
 ---
 
-## 🏷️ Penamaan Berkas
+## Penamaan Berkas
 
 > [!WARNING]
 > Ikuti ketentuan tugas untuk penamaan berkas:
@@ -145,7 +144,7 @@ Ubah `KELAS` dan `KELOMPOK` pada nama notebook ini.
 
 ---
 
-## ✅ Checklist Video (7-12 menit, YouTube Public/Unlisted)
+## Video (7-12 menit, YouTube Public/Unlisted)
 
 - [ ] Menyebut mata kuliah, kelas, kelompok, topik, nama anggota yang berkontribusi
 - [ ] Menampilkan input data, QC, tahapan pengolahan (layar notebook, bukan hanya slide)
