@@ -21,7 +21,7 @@ Tautan video YouTube [Link Video Kelompok 3](https://youtu.be/1TjJ3FVWMu0?si=JBA
 2. `jupyter notebook`, buka notebook, pilih **Kernel > Restart & Run All**
 3. Seed tetap (`SEED = 62219`), sehingga angka pada tabel dan gambar identik di semua komputer. Folder `data`, `output`, dan `hasil` dibuat ulang otomatis.
 4. Uji unit: `test_gravfilter.py` (dari branch notebook).
-5. Untuk data lapangan: siapkan data berbentuk **grid persegi dengan jarak sama** (anomali dalam mGal, koordinat dalam m), ganti sel pembuatan data di Bagian 2 dan sel QC di Bagian 3, lalu isi `data/METADATA.md`. Kunci jawaban tidak tersedia pada data lapangan sehingga RMSE tidak bisa dihitung; gunakan peta, profil, dan geologi untuk memilih parameter (lihat Bagian 5 dan 8 notebook).
+5. Untuk data lapangan: siapkan data berbentuk **grid persegi dengan jarak sama** (anomali dalam mGal, koordinat dalam m), ganti sel pembuatan data di Bagian 2 dan sel QC di Bagian 3, lalu isi `data/METADATA.md`.
 
 ## Pembagian peran dan alur kerja
 | Minggu | Aktivitas | Pelaksana utama | Hasil |
@@ -34,9 +34,6 @@ Tautan video YouTube [Link Video Kelompok 3](https://youtu.be/1TjJ3FVWMu0?si=JBA
 | 3 | Peta, profil, interpretasi, keterbatasan | Interpretation lead | Gambar 03-04, Bagian 7-8 |
 | 3-4 | Modul PDF, storyboard dan rekaman video | Module & video lead | Modul, video YouTube |
 | 4 | Cek kelengkapan, README, akses dosen, penamaan berkas | QA & repository lead | Repository final |
-
-**Checklist Data & QC Lead:** grid persegi dan reguler, satuan (mGal), sistem koordinat, nilai hilang, lonjakan, rentang nilai wajar, galat data setelah QC, metadata dan lisensi data, bukti perbaikan data tercatat.
-**Checklist Coding Lead:** fungsi dengan penjelasan singkat, uji unit, seed tetap, tidak ada path absolut, `requirements.txt`, notebook jalan dari **Restart & Run All**, sumber dan lisensi library/kode pihak lain tercantum.
 
 ## Penamaan berkas (ketentuan tugas)
 `MAG62219_Kelas_Kelompok_Topik_JenisLuaran`, misalnya `MAG62219_B_K3_RegionalResidual_Notebook.ipynb`. Ubah `KELAS` dan `KELOMPOK` pada nama notebook ini.
