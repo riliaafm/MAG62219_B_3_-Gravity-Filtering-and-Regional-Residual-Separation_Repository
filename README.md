@@ -10,7 +10,7 @@ MAG62219 Metode Gravitasi dan Magnetik | Kelas: `Metode Gravitasi dan Magnetik B
 | `data` | `grid_mentah.csv` (sengaja berisi 1 NaN dan 1 lonjakan), `grid_bersih.csv`, `kunci_jawaban.csv` (regional dan residual sebenarnya), `METADATA.md` |
 | `output` | `uji_orde_polinomial.csv`, `uji_tinggi_upward_continuation.csv`, `hasil_regional_residual.csv` |
 | `docs` | `LAPORAN_QC.md`, `PENJELASAN_KODE.md` (asal usul, definisi, dan fungsi tiap kode di notebook) |
-| `hasil` | Hasil Peta dan Grafik |
+| `figures` | Hasil Peta dan Grafik |
 | `modul` | Modul PDF Makalah Project Base |
 | `referensi` | Referensi dalam pengerjaan Project Base |
 
