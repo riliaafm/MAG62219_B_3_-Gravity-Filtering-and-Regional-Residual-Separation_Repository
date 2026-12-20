@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌍 Tutorial GravMag
+# Tutorial GravMag
 ### Gravity Filtering & Regional-Residual Separation
 
 **Project Base · GravMag Digital Lab**
@@ -19,7 +19,7 @@
 [Video](https://youtu.be/1TjJ3FVWMu0?si=JBAH_ktrXIOjv88p) ·
 [Anggota](#-anggota-kelompok-3) ·
 [Cara Menjalankan](#-cara-menjalankan-ulang) ·
-[Isi Repository](#-isi-repository) ·
+[Isi Repository](#-isi-repository)
 
 </div>
 
