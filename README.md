@@ -41,7 +41,7 @@ MAG62219 Metode Gravitasi dan Magnetik | Kelas: `Metode Gravitasi dan Magnetik B
 **Checklist Coding Lead:** fungsi dengan penjelasan singkat, uji unit, seed tetap, tidak ada path absolut, `requirements.txt`, notebook jalan dari **Restart & Run All**, sumber dan lisensi library/kode pihak lain tercantum.
 
 ## Penamaan berkas (ketentuan tugas)
-`MAG62219_Kelas_Kelompok_Topik_JenisLuaran`, misalnya `MAG62219_A_K3_RegionalResidual_Notebook.ipynb`. Ubah `KELAS` dan `KELOMPOK` pada nama notebook ini.
+`MAG62219_Kelas_Kelompok_Topik_JenisLuaran`, misalnya `MAG62219_B_K3_RegionalResidual_Notebook.ipynb`. Ubah `KELAS` dan `KELOMPOK` pada nama notebook ini.
 
 ## Video (7-12 menit, YouTube Public/Unlisted)
 - [ ] Menyebut mata kuliah, kelas, kelompok, topik, nama anggota yang berkontribusi
