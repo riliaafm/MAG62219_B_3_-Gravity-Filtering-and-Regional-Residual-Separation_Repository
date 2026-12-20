@@ -16,7 +16,7 @@ MAG62219 Metode Gravitasi dan Magnetik | Kelas: `Metode Gravitasi dan Magnetik B
 | `docs/video/` | Panduan rekam di Google Colab dan naskah video per peran: Data & QC Lead, Coding / Processing Lead, Testing & Parameter Lead |
 | `modul/` | Modul PDF 8-15 halaman (diisi kelompok) |
 | `logbook/` | Template logbook dan entri awal Data & QC / Coding |
-| Tautan video YouTube | `https://youtu.be/1TjJ3FVWMu0` |
+| Tautan video YouTube | `[Link Video Kelompok 3](https://youtu.be/1TjJ3FVMu0)` |
 
 ## Cara menjalankan ulang
 1. Python 3.10+ lalu `pip install -r requirements.txt`
