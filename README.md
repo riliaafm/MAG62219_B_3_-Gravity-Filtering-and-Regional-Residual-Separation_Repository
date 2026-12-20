@@ -13,7 +13,7 @@ MAG62219 Metode Gravitasi dan Magnetik | Kelas: `Metode Gravitasi dan Magnetik B
 | `modul` | Modul PDF Makalah Project Base |
 | `referensi` | Referensi dalam pengerjaan Project Base |
 
-Tautan video YouTube [Link Video Kelompok 3](https://youtu.be/1TjJ3FVMu0)
+Tautan video YouTube [Link Video Kelompok 3](https://youtu.be/1TjJ3FVWMu0?si=JBAH_ktrXIOjv88p)
 
 ## Cara menjalankan ulang
 1. Python 3.10+ lalu `pip install -r requirements.txt`
