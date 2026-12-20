@@ -1,7 +1,5 @@
-# MAG62219_B_3_-Gravity-Filtering-and-Regional-Residual-Separation_Repository
-Project Base - GravMag Digital Lab - Faculty of Science, Technology, and Mathematics
 # Tutorial GravMag: Gravity Filtering dan Regional-Residual Separation
-
+Project Base - GravMag Digital Lab - Faculty of Science, Technology, and Mathematics
 MAG62219 Metode Gravitasi dan Magnetik | Kelas: `Metode Gravitasi dan Magnetik B` | Kelompok: `3`
 
 ## Isi repository
@@ -45,6 +43,6 @@ Tautan video YouTube [Link Video Kelompok 3](https://youtu.be/1TjJ3FVMu0)
 ## Video (7-12 menit, YouTube Public/Unlisted)
 - [ ] Menyebut mata kuliah, kelas, kelompok, topik, nama anggota yang berkontribusi
 - [ ] Menampilkan input data, QC, tahapan pengolahan (layar notebook, bukan hanya slide)
-- [ ] Menampilkan parameter yang diuji, hasil, interpretasi, keterbatasan
+- [ ] Menampilkan parameter yang diuji, hasil, interpretasi
 - [ ] Audio jelas, tampilan terbaca, tautan dapat dibuka tanpa permintaan akses (bukan Private)
 - [ ] Tautan dicantumkan di README dan dokumen pengumpulan
